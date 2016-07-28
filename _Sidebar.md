@@ -1,3 +1,3 @@
 ## Test
   * [Home](Home)
-  * [Test](test)
+  * [Test](Test-Japan-Map)
